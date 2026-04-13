@@ -91,7 +91,7 @@ jobs:
         docker run --rm -v $PWD:/root --entrypoint bash docker.io/chocolatey/choco -c 'choco pack'
 
     - name: Release
-      uses: softprops/action-gh-release@v2
+      uses: softprops/action-gh-release@v3
       with:
         tag_name: "${{ env.VERSION }}"
         files: |
